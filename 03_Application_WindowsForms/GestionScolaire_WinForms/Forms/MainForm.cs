@@ -26,7 +26,7 @@ public sealed class MainForm : Form
 
     private void BuildNavigation()
     {
-        var brand = new Label { Text = "GESTION\\nSCOLAIRE", ForeColor = Color.White, Font = new Font("Segoe UI", 17, FontStyle.Bold), Height = 90, Dock = DockStyle.Top, TextAlign = ContentAlignment.MiddleCenter };
+        var brand = new Label { Text = "GESTION SCOLAIRE", ForeColor = Color.White, Font = new Font("Segoe UI", 17, FontStyle.Bold), Height = 90, Dock = DockStyle.Top, TextAlign = ContentAlignment.MiddleCenter };
         _nav.Controls.Add(brand);
         var menu = new (string Text, Action Action)[] {
             ("▦  Tableau de bord", ShowDashboard),
